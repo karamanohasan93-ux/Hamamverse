@@ -1,1 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HamamVerse ($HAMAM) | Turkish Community Power</title>
+  <script src="https://tailwindcss.com"></script>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    body { font-family: 'Space Grotesk', sans-serif; background-color: #09060d; color: #ffffff; overflow-x: hidden; }
+    .glass { background: rgba(24, 15, 34, 0.72); backdrop-filter: blur(16px); border: 1px solid rgba(236, 72, 153, 0.25); }
+    .gold-text { background: linear-gradient(135deg, #fde047 0%, #eab308 50%, #ca8a04 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .pink-glow { box-shadow: 0 0 40px rgba(236, 72, 153, 0.25); }
+    @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+    .animate-float { animation: float 4s ease-in-out infinite; }
+  </style>
+</head>
+<body class="antialiased selection:bg-pink-500 selection:text-white">
 
+  <!-- Üst Menü -->
+  <nav class="sticky top-0 z-50 glass border-b border-pink-500/20 px-4 py-3">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-2xl">🪳</span>
+        <span class="font-extrabold text-xl tracking-tight gold-text">HAMAMVERSE</span>
+        <span class="hidden sm:inline-block text-xs bg-yellow-500/20 text-yellow-300 border border-yellow-500/40 px-2 py-0.5 rounded-full font-semibold">BNB CHAIN</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="https://t.me" target="_blank" class="bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-400/40 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition">Telegram</a>
+        <a href="https://tiktok.com" target="_blank" class="bg-pink-500/20 hover:bg-pink-500/30 text-pink-300 border border-pink-400/40 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition">TikTok</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero & Ön Satış Bölümü -->
+  <main class="max-w-6xl mx-auto px-4 pt-8 pb-16">
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-500/15 border border-pink-500/30 text-pink-300 text-xs font-bold mb-4">
+        🇹🇷 TURKISH COMMUNITY POWER • HEDEF BINANCE
+      </div>
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-4 leading-tight">
+        Her Şey Biter, <span class="gold-text">Hamam Coin</span> Kalır!
+      </h1>
+      <p class="text-gray-300 text-sm sm:text-base">
+        Türk kripto topluluğunun küresel gücünü göstermek için BNB Chain üzerinde doğan deflasyonist meme coin ekosistemi.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-12 gap-8 items-center">
+      <!-- Sol & Orta: Dairesel Chart + Satın Alma + Sayaç -->
+      <div class="lg:col-span-7 glass rounded-3xl p-6 sm:p-8 pink-glow">
+        
+        <!-- 1. Dairesel Ön Satış Grafiği & Hamam Coin Merkezi -->
+        <div class="flex flex-col items-center mb-8">
+          <div class="relative w-52 h-52 flex items-center justify-center">
+            <svg class="w-full h-full -rotate-90" viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="52" stroke="rgba(255,255,255,0.08)" stroke-width="10" fill="none" />
+              <circle id="progressRing" cx="60" cy="60" r="52" stroke="url(#grad)" stroke-width="10" stroke-dasharray="326.7" stroke-dashoffset="261.3" stroke-linecap="round" fill="none" />
+              <defs>
+                <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#ec4899" />
+                  <stop offset="100%" stop-color="#eab308" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="absolute inset-4 rounded-full bg-gradient-to-br from-yellow-400 via-amber-500 to-yellow-700 p-1 shadow-2xl flex items-center justify-center overflow-hidden">
+              <img src="logo.png.JPG" alt="Hamam Coin" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover rounded-full" />
+              <div class="hidden w-full h-full rounded-full bg-zinc-900 flex-col items-center justify-center text-center p-2">
+                <span class="text-3xl">🪳</span>
+                <span class="text-[11px] font-extrabold gold-text leading-tight mt-1">HAMAM COIN</span>
+                <span class="text-[9px] text-yellow-300/80">$HAMAM</span>
+              </div>
+            </div>
+          </div>
+          <div class="text-center mt-3">
+            <p class="text-xs text-gray-400 uppercase tracking-wider">Ön Satış İlerlemesi (%40 Arz = 4.000.000.000 HAMAM)</p>
+            <p class="text-lg font-extrabold text-white mt-0.5"><span id="soldAmount" class="gold-text">800,000,000</span> / 4,000,000,000 HAMAM</p>
+            <p class="text-xs text-pink-400 font-semibold">Hard Cap: 1,000,000 USDT • 1 HAMAM = 0.00025 USDT</p>
+          </div>
+        </div>
+
+        <!-- 2. Satın Alma Bölümü -->
+        <div class="bg-black/40 border border-white/10 rounded-2xl p-4 sm:p-5 mb-6">
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-xs font-bold text-gray-300">Ödeme Birimi Seçin (BEP-20)</span>
+            <div class="flex gap-2">
+              <button onclick="setCurrency('USDT')" id="btnUSDT" class="px-3 py-1 rounded-lg text-xs font-bold bg-pink-600 text-white">USDT</button>
+              <button onclick="setCurrency('BNB')" id="btnBNB" class="px-3 py-1 rounded-lg text-xs font-bold bg-white/10 text-gray-300">BNB</button>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3 mb-4">
+            <div>
+              <label class="block text-[11px] text-gray-400 mb-1">Ödenecek Tutar (<span id="currLabel">USDT</span>)</label>
+              <input id="payInput" type="number" value="100" min="1" oninput="calculateTokens()" class="w-full bg-zinc-900 border border-pink-500/30 rounded-xl px-3 py-2.5 text-white font-bold focus:outline-none focus:border-yellow-400" />
+            </div>
+            <div>
+              <label class="block text-[11px] text-gray-400 mb-1">Alacağınız Miktar ($HAMAM)</label>
+              <input id="receiveInput" type="text" value="400,000" readonly class="w-full bg-zinc-900/70 border border-yellow-500/30 rounded-xl px-3 py-2.5 text-yellow-300 font-extrabold" />
+            </div>
+          </div>
+
+          <button onclick="handleBuy()" id="buyBtn" class="w-full py-3.5 rounded-xl font-extrabold text-black bg-gradient-to-r from-yellow-400 via-amber-400 to-yellow-500 hover:brightness-110 transition shadow-lg">
+            Cüzdan Bağla & Erken Satın Al
+          </button>
+          <p id="statusMsg" class="text-center text-xs text-emerald-400 mt-2 hidden"></p>
+        </div>
+
+        <!-- 3. Presale Bitiş Sayacı -->
+        <div class="text-center">
+          <p class="text-xs uppercase tracking-widest text-pink-300 font-bold mb-2">Ön Satış Bitiş Geri Sayımı (01.01.2027)</p>
+          <div class="grid grid-cols-4 gap-2 sm:gap-3">
+            <div class="bg-white/5 border border-white/10 rounded-xl py-2.5">
+              <div id="days" class="text-xl sm:text-2xl font-extrabold gold-text">00</div>
+              <div class="text-[10px] text-gray-400">GÜN</div>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-xl py-2.5">
+              <div id="hours" class="text-xl sm:text-2xl font-extrabold gold-text">00</div>
+              <div class="text-[10px] text-gray-400">SAAT</div>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-xl py-2.5">
+              <div id="minutes" class="text-xl sm:text-2xl font-extrabold gold-text">00</div>
+              <div class="text-[10px] text-gray-400">DAKİKA</div>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-xl py-2.5">
+              <div id="seconds" class="text-xl sm:text-2xl font-extrabold text-pink-400">00</div>
+              <div class="text-[10px] text-gray-400">SANİYE</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sağ Bölüm: Hamamcan Maskot -->
+      <div class="lg:col-span-5 flex flex-col items-center">
+        <div class="relative w-full max-w-sm rounded-3xl overflow-hidden glass border-2 border-pink-500/40 p-3 pink-glow animate-float">
+          <img src="Hamamcan.png.JPG" alt="Hamamcan Boss" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-96 object-cover rounded-2xl" />
+          <div class="hidden w-full h-96 rounded-2xl bg-gradient-to-b from-pink-950/60 to-zinc-950 flex-col items-center justify-center text-center p-6">
+            <span class="text-7xl mb-4">🪳🕶️</span>
+            <h3 class="text-2xl font-extrabold gold-text">HAMAMCAN BOSS</h3>
+            <p class="text-xs text-gray-300 mt-2">Görsel adını GitHub'daki dosya adıyla eşleştirdiğinizde burada görünecektir.</p>
+          </div>
+          <div class="mt-3 flex items-center justify-between px-2">
+            <div>
+              <p class="text-sm font-extrabold text-white">HAMAMCAN BOSS</p>
+              <p class="text-xs text-pink-400">Toplam Arz: 10.000.000.000</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg bg-yellow-500/20 text-yellow-300 text-xs font-bold">%2 Yakım</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tokenomics & %2 Yakım -->
+    <section class="mt-16">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-center mb-8">Tokenomics & <span class="gold-text">%2 Otomatik Yakım</span></h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="glass rounded-2xl p-5">
